@@ -1,0 +1,29 @@
+{
+  "name": "Renamer",
+  "id": "com.mi-0698.renamer",
+  "url": "https://mi-0698.github.io/renamer/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.renamer": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.renamer",
+          "version": "1.0.0",
+          "displayName": "Renamer",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/renamer/releases/download/v1.0.0/com.mi-0698.renamer-1.0.0.zip",
+          "zipSHA256": "c77d4dc15f65e6e96e7c17b0339684e7d5600505526e44e930017e453b98b20e"
+        }
+      }
+    }
+  }
+}
