@@ -22,6 +22,23 @@
           "vpmDependencies": {},
           "url": "https://github.com/mi-0698/renamer/releases/download/v1.0.0/com.mi-0698.renamer-1.0.0.zip",
           "zipSHA256": "c77d4dc15f65e6e96e7c17b0339684e7d5600505526e44e930017e453b98b20e"
+        },
+        "1.0.1": {
+          "name": "com.mi-0698.renamer",
+          "version": "1.0.1",
+          "displayName": "Renamer",
+          "description": "プロジェクトタブで複製したときの(1)を_1に変更します",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/renamer/releases/download/v1.0.1/com.mi-0698.renamer-1.0.1.zip",
+          "zipSHA256": "f5c47511f75e575d0ebdd2df9cd389b77c72dfec6abb20a6b403eb720fca9ddc"
         }
       }
     }
