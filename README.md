@@ -1,6 +1,6 @@
 # Renamer
 
-Unity / VRChat tool package.
+プロジェクトタブで複製したときの(1)を_1に変更します
 
 ## Package Info
 - **Package Name**: `com.mi-0698.renamer`

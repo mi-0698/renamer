@@ -1,8 +1,8 @@
 {
   "name": "com.mi-0698.renamer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Renamer",
-  "description": "",
+  "description": "プロジェクトタブで複製したときの(1)を_1に変更します",
   "unity": "2022.3",
   "license": "MIT",
   "author": {
